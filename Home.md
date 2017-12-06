@@ -20,10 +20,10 @@
 				tempTopNBestPositions[temp_ptr].fitness = block[i].topNLocalBestPositions[k].fitness
 				Increment temp_ptr by 1
 			Else:
-				If block[i].topNLocalBestPositions[k].fitness > tempTopNBestPositions[0].fitness:
+				If block[i].topNLocalBestPositions[k].fitness > tempTopNBestPositions[1].fitness:
 					Remove tempTopNBestPosition[N]
 					Add block[i].topNLocalBestPositions[k] to the front of tempTopNBestPositions
-				Else if block[i].topNLocalBestPositions[k].fitness < tempTopNBestPositions[0].fitness and 		block[i].topNLocalBestPositions[k].fitness > tempTopNBestPositions[N].fitness:
+				Else if block[i].topNLocalBestPositions[k].fitness < tempTopNBestPositions[1].fitness and block[i].topNLocalBestPositions[k].fitness > tempTopNBestPositions[N].fitness:
 					Remove tempTopNBestPosition[N]
 					Add block[i].topNLocalBestPositions[k] to the tempTopNBestPositions at the correct position depending on fitness value
 				Else:
