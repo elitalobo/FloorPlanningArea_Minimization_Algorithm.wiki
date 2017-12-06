@@ -38,3 +38,7 @@
 ### Sample 3D Floor Plan created by the algorithm
 
 ![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/3d_floorplan.png)
+
+### Dead Area Percentage Plot
+
+![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/dead_area_percent_plot.png)
