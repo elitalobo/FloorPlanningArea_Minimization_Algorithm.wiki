@@ -6,7 +6,8 @@
    Set value of N # no of top best states to be explored
    Set value of n # no of blocks 
    Place the first block at (0,0)
-   Use Particle Search Optimization to find top  N global best positions for the second block 
+   Use Particle Search Optimization to find top  N best positions for the second block.
+   # topNGlobalBestPositions is initialized with N best positions found for the second block.  
    For each block i (2...n):
 	initialize tempTopNBestPositions (linked hashmap) of size N with empty position objects
 	initialize temp_ptr = 0
@@ -25,17 +26,20 @@
 					Add block[i].topNLocalBestPositions[k] to the front of tempTopNBestPositions
 				Else if block[i].topNLocalBestPositions[k].fitness < tempTopNBestPositions[1].fitness and block[i].topNLocalBestPositions[k].fitness > tempTopNBestPositions[N].fitness:
 					Remove tempTopNBestPosition[N]
-					Add block[i].topNLocalBestPositions[k] to the tempTopNBestPositions at the correct position depending on fitness value
+					Add block[i].topNLocalBestPositions[k] to tempTopNBestPositions at the correct position depending on fitness value
 				Else:
 					do nothing
 	set topNGlobalBestPositions = tempTopNBestPosition
 
 ```
-### Sample 2D Floor Plan created by the algorithm
+### Sample 2D floorplans created by the algorithm
 
 ![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/2DFloorplan.png)
+![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/test20.png)
+![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/test9th0.png)
+![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/testing0.png)
 
-### Sample 3D Floor Plan created by the algorithm
+### Sample 3D floorplan created by the algorithm
 
 ![](https://github.com/elitalobo/FloorPlanningArea_Minimization_Algorithm/blob/master/images/3d_floorplan.png)
 
